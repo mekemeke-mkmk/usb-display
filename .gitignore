@@ -15,4 +15,10 @@ coverage/
 *.dll
 *.dylib
 *.so
+*.bin
+*.msi
+*.dump/
+analysis/disassembly/
+extracted/
+msi-extracted/
 .vscode/*.code-workspace
