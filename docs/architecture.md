@@ -4,11 +4,11 @@
 
 ```text
 [Sender PC]
-  capture -> encode -> packetize -> tcp stream over usb virtual lan
+  capture -> encode -> packetize -> wired Ethernet
                                                |
                                                v
-[Receiver PC]
-  tcp receive -> decode -> render
+[Surface Pro 6]
+  receive -> decode -> render + touch return
 ```
 
 ## Phase split
@@ -37,6 +37,10 @@
 - Windows indirect display driver path
 - OS-visible display surface integration
 - Touch and pointer return path
+
+The first practical topology is ordinary Gigabit Ethernet through a USB 3.x
+NIC on the Surface, with spacedesk as the mature extended-display/touch path.
+The xDCI FFU path is documented separately and is not a runtime transport.
 
 ## Recommended boundaries
 
